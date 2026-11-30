@@ -1,0 +1,66 @@
+{
+  "pages": [
+    {
+      "path": "pages/search/index",
+      "style": {
+        "navigationBarTitleText": "极速查价",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/garment-form/index",
+      "style": {
+        "navigationBarTitleText": "录款/编辑"
+      }
+    },
+    {
+      "path": "pages/quote/index",
+      "style": {
+        "navigationBarTitleText": "报价篮"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的店铺"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录衣查查",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "衣查查",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F6FA"
+  },
+  "tabBar": {
+    "color": "#64748B",
+    "selectedColor": "#E11D48",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/search/index",
+        "text": "查价"
+      },
+      {
+        "pagePath": "pages/garment-form/index",
+        "text": "录款"
+      },
+      {
+        "pagePath": "pages/quote/index",
+        "text": "报价单"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  }
+}
